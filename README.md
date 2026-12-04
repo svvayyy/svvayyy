@@ -17,6 +17,9 @@ I like thoughtful interfaces, useful little details, software that respects your
     <td><strong><a href="https://github.com/svvayyy/ClipTape">ClipTape</a></strong><br />A free, open-source macOS screen recorder that makes recording fast and not a whole "event." <br /><sub>macOS · SwiftUI · On-device</sub></td>
   </tr>
   <tr>
+    <td width="82" align="center"><a href="https://github.com/svvayyy/Muxtra"><img src="assets/muxtra.png" width="64" height="64" alt="Muxtra icon" /></a></td>
+    <td><strong><a href="https://github.com/svvayyy/Muxtra">Muxtra</a></strong><br />A Linux base for Intel Macs, built for AI agents. Turns old Macs into fast, headless machines for coding agents.<br /><sub>Linux · Rust · In development</sub></td>
+  </tr>
 </table>
 
 ### Other things

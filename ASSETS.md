@@ -4,6 +4,6 @@ The banner is an original SVG created for this profile. Project icons are copied
 
 - Ghost Beat: https://github.com/svvayyy/ghostbeat/blob/main/icon.png
 - ClipTape: https://github.com/svvayyy/ClipTape/blob/main/docs/assets/icon-256.png
-- Muxtra: https://github.com/svvayyy/Muxtra/blob/main/website/assets/muxtra-icon.png
+- Muxtra: https://github.com/svvayyy/Muxtra/blob/main/brand/muxtra-icon-512.png
 
 No private project screenshots, personal photos, or third-party analytics widgets are included.
