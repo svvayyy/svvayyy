@@ -9,7 +9,7 @@ I like thoughtful interfaces, useful little details, software that respects your
 
 <table>
   <tr>
-    <td width="82" align="center"><a href="https://github.com/svvayyy/ghostbeat"><img src="assets/ghost-beat.png" width="64" height="64" alt="Ghost Beat icon" /></a></td>
+    <td width="82" align="center"><a href="https://github.com/svvayyy/ghostbeat"><img src="assets/ghost-beat-v3.png" width="64" height="64" alt="Ghost Beat icon" /></a></td>
     <td><strong><a href="https://github.com/svvayyy/ghostbeat">Ghost Beat</a></strong><br />A timing trainer for musicians. Helps you improve your internal timing and practice better.<br /><sub>Music · iPhone · SwiftUI</sub></td>
   </tr>
   <tr>
